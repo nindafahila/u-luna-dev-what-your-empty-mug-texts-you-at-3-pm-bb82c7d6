@@ -1,23 +1,23 @@
 #!/usr/bin/env python3
 """What Your Empty Mug Texts You at 3 PM -- make.fun entry.
 
-Writes one text message from an empty desk mug, begging for a refill,
-to /output/entry.txt. The line is fixed, so both grading runs produce
-byte-identical output. Python 3.13, standard library only.
+Writes one fixed text message from an empty desk mug to
+/output/entry.txt, so both grading runs produce byte-identical
+output. Python standard library only.
 
-Candidates considered while writing it:
-- a mug filing a missing-coffee report with the desk lamp;
-- a mug threatening to join the water bottle's union;
-- the chosen one, because "one more email" is the exact lie every
-  desk worker tells at 3 PM, and the mug has clearly been timing it.
+Choices considered: a mug reporting itself missing, a mug
+demanding custody of the kettle, and the chosen line -- the mug
+notices the drinker's 3 PM blinking first, then trades a refill
+for silence about the morning's third coffee. That bargain gives
+the mug a voice: observant, dry, and slightly blackmailing.
 """
 
 import os
 from pathlib import Path
 
 ENTRY = (
-    "u up? it's 3pm, i'm bone dry, and your 'one more email' "
-    "has lasted two hours. refill me before i haunt the keyboard."
+    "3pm check-in: i'm empty, you're blinking in Morse code. "
+    "refill me and i'll pretend this morning's third coffee never happened."
 )
 
 
